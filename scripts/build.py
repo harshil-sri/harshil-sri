@@ -8,7 +8,7 @@ import json
 import os
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 USER = "harshil-sri"
@@ -42,13 +42,8 @@ def graphql(query, **variables):
     return data["data"]
 
 
-def ago(iso):
-    seconds = (NOW - datetime.fromisoformat(iso.replace("Z", "+00:00"))).total_seconds()
-    for unit, size in (("day", 86400), ("hour", 3600), ("minute", 60)):
-        if seconds >= size:
-            n = int(seconds // size)
-            return f"{n} {unit}{'s' if n > 1 else ''} ago"
-    return "just now"
+def short_date(iso):
+    return datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime("%d %b %Y").lstrip("0")
 
 
 PROFILE_QUERY = """
@@ -101,7 +96,7 @@ def recent_section(user):
     rows = []
     for when, repo, commit in items[:4]:
         message = html.escape(commit.get("messageHeadline", ""))[:80]
-        rows.append(f"- **[{repo['nameWithOwner']}]({repo['url']})**: {message} <sub>({ago(when)})</sub>")
+        rows.append(f"- **[{repo['nameWithOwner']}]({repo['url']})**: {message} <sub>({short_date(when)})</sub>")
     return "\n".join(rows) if rows else "_Nothing public pushed recently._"
 
 
@@ -226,11 +221,9 @@ def main():
     (out / "languages.svg").write_text(languages_svg(user), encoding="utf-8")
 
     text = (ROOT / "templates" / "README.tpl.md").read_text(encoding="utf-8")
-    ist = NOW.astimezone(timezone(timedelta(hours=5, minutes=30)))
     replacements = {
         "{{recent}}": recent_section(user),
         "{{endorsements}}": endorsements_section(),
-        "{{updated}}": ist.strftime("%d %b %Y, %H:%M IST"),
     }
     for key, value in replacements.items():
         text = text.replace(key, value)
