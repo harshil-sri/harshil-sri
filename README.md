@@ -13,10 +13,10 @@ AI/ML student at VIPS-TC, working on computer vision, audio deepfakes and ML sys
 
 ### Right now
 
+- **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Fix the Kolbeinsson reference and tighten ethics and limits text <sub>(9 Dec 2026)</sub>
 - **[harshil-sri/MONAI](https://github.com/harshil-sri/MONAI)**: docs(detection): clarify BoxToMask/MaskToBox StandardMode axis order … <sub>(27 Nov 2026)</sub>
 - **[harshil-sri/torchmetrics](https://github.com/harshil-sri/torchmetrics)**: Count all samples in multilabel ranking loss (#3672) <sub>(27 Nov 2026)</sub>
 - **[harshil-sri/open_clip](https://github.com/harshil-sri/open_clip)**: Default --lock-text-freeze-layer-norm to True via BooleanOptionalAction <sub>(27 Nov 2026)</sub>
-- **[harshil-sri/segmentation_models.pytorch](https://github.com/harshil-sri/segmentation_models.pytorch)**: Merge pull request #1472 from qubvel-org/dependabot/pip/requirements/… <sub>(27 Nov 2026)</sub>
 
 ### Projects
 
