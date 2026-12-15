@@ -13,10 +13,10 @@ AI/ML student at VIPS-TC, working on computer vision, audio deepfakes and ML sys
 
 ### Right now
 
-- **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Count a labeller&#x27;s repeat of wtag-2 that passes the speed rule <sub>(14 Dec 2026)</sub>
+- **[harshil-sri/lenstronomy](https://github.com/harshil-sri/lenstronomy)**: Merge pull request #928 from Egbertjing/fix/kinematic-light-index <sub>(15 Dec 2026)</sub>
+- **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Drop the repeat-batch sentence from the paper <sub>(15 Dec 2026)</sub>
 - **[Chirag-agg/Quorum-qualcomm-hack](https://github.com/Chirag-agg/Quorum-qualcomm-hack)**: Add MIT license <sub>(13 Dec 2026)</sub>
 - **[harshil-sri/MONAI](https://github.com/harshil-sri/MONAI)**: docs(detection): clarify BoxToMask/MaskToBox StandardMode axis order … <sub>(27 Nov 2026)</sub>
-- **[harshil-sri/torchmetrics](https://github.com/harshil-sri/torchmetrics)**: Count all samples in multilabel ranking loss (#3672) <sub>(27 Nov 2026)</sub>
 
 ### Projects
 
