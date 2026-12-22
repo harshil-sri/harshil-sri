@@ -13,10 +13,10 @@ AI/ML student at VIPS-TC, working on computer vision, audio deepfakes and ML sys
 
 ### Right now
 
-- **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Use complete two-person labels on all 12 batches in section 6 <sub>(21 Dec 2026)</sub>
+- **[harshil-sri/project-sites](https://github.com/harshil-sri/project-sites)**: Add the ego-vision site: first-person footage, a timing game and the … <sub>(22 Dec 2026)</sub>
+- **[harshil-sri/delegates](https://github.com/harshil-sri/delegates)**: Point the README demo link at the live site <sub>(22 Dec 2026)</sub>
+- **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Log the SSRN preprint submission (TechRxiv closed) <sub>(21 Dec 2026)</sub>
 - **[harshil-sri/tempo](https://github.com/harshil-sri/tempo)**: Add screenshots and correct the README <sub>(16 Dec 2026)</sub>
-- **[harshil-sri/lenstronomy](https://github.com/harshil-sri/lenstronomy)**: Merge pull request #928 from Egbertjing/fix/kinematic-light-index <sub>(15 Dec 2026)</sub>
-- **[Chirag-agg/Quorum-qualcomm-hack](https://github.com/Chirag-agg/Quorum-qualcomm-hack)**: Add MIT license <sub>(13 Dec 2026)</sub>
 
 ### Projects
 
