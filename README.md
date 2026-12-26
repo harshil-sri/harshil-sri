@@ -13,8 +13,8 @@ AI/ML student at VIPS-TC, working on computer vision, audio deepfakes and ML sys
 
 ### Right now
 
-- **[harshil-sri/project-sites](https://github.com/harshil-sri/project-sites)**: Calm the text scale so the room shows through <sub>(25 Dec 2026)</sub>
-- **[harshil-sri/deep-voice-defender](https://github.com/harshil-sri/deep-voice-defender)**: Add speaker-level intervals and soften the augmentation claim <sub>(25 Dec 2026)</sub>
+- **[harshil-sri/project-sites](https://github.com/harshil-sri/project-sites)**: Move Teaching after Projects and make the 100 days one short scroll <sub>(26 Dec 2026)</sub>
+- **[harshil-sri/deep-voice-defender](https://github.com/harshil-sri/deep-voice-defender)**: Lead the README with the project&#x27;s aim and link the site <sub>(26 Dec 2026)</sub>
 - **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Redirect the old project page to ego.harshil-sri.in <sub>(24 Dec 2026)</sub>
 - **[harshil-sri/delegates](https://github.com/harshil-sri/delegates)**: Point the README demo link at the live site <sub>(22 Dec 2026)</sub>
 
