@@ -13,10 +13,10 @@ AI/ML student at VIPS-TC, working on computer vision, audio deepfakes and ML sys
 
 ### Right now
 
+- **[harshil-sri/scrollsaver-bot](https://github.com/harshil-sri/scrollsaver-bot)**: Publish a cleaned copy of ScrollSaver <sub>(31 Dec 2026)</sub>
+- **[harshil-sri/project-sites](https://github.com/harshil-sri/project-sites)**: Move the tiny GPT highlight to 6 pm IST, when its reel goes up <sub>(31 Dec 2026)</sub>
 - **[harshil-sri/deep-voice-defender](https://github.com/harshil-sri/deep-voice-defender)**: Worklog: record the SSRN submission of the report <sub>(26 Dec 2026)</sub>
-- **[harshil-sri/project-sites](https://github.com/harshil-sri/project-sites)**: Match the website guide&#x27;s wording to the reel <sub>(26 Dec 2026)</sub>
 - **[harshil-sri/ego-vision](https://github.com/harshil-sri/ego-vision)**: Redirect the old project page to ego.harshil-sri.in <sub>(24 Dec 2026)</sub>
-- **[harshil-sri/delegates](https://github.com/harshil-sri/delegates)**: Point the README demo link at the live site <sub>(22 Dec 2026)</sub>
 
 ### Projects
 
